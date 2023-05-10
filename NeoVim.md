@@ -3,6 +3,8 @@
 
 # [Bufferline](https://github.com/akinsho/bufferline.nvim)
 
+Depends on [vim-bbye](https://github.com/moll/vim-bbye) to close buffers.
+
 ## Issues
 When using the [Alacritty](https://github.com/alacritty/alacritty) terminal emulator, the `padded_slope` and `padded_slant` separator style do not render properly, so a small fix in the source code has to be made.
 
