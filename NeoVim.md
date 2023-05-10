@@ -1,3 +1,6 @@
+# Table of Contents
+- [Bufferline](https://github.com/reyniersbram/dotfiles/wiki/NeoVim#Bufferline)
+
 # Bufferline
 
 When using the [Alacritty](https://github.com/alacritty/alacritty) terminal emulator, the `padded_slope` and `padded_slant` separator style do not render properly, so a small fix in the source code has to be made.
